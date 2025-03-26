@@ -1,11 +1,13 @@
-Feel free to add things below...
+### Feel free to add things below...
+
+**Even better:**  Briefly summarize here, and then link to an issue in some Clawpack repository, creating a new one if necessary (e.g. in [geoclaw/issues](https://github.com/clawpack/geoclaw/issues) or another repository such as visclaw if that's more relevant).  Having it as an issue makes it easier for other to join the discussion about it, and makes sure it doesn't get lost after the worshop ends.
 
 
 ## Possible topics for the hackathon:
 
  - Add sediment transport to D-Claw (and GeoClaw?)
  - Add precipitation as a standard feature in GeoClaw and D-Claw
- - PyVista/GeoVista visualization tools in 3D
+ - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311)
  - Add more examples to geoclaw/examples, e.g. 
     - Periodic in longitude on sphere
     - Illustrating restart capabilities
