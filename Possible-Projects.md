@@ -12,6 +12,7 @@
     - Periodic in longitude on sphere
     - Illustrating restart capabilities
     - More complete example of realistic tsunami from source to inundation
+ - Adopt [`xarray`](https://docs.xarray.dev/en/stable/index.html) and [`rioxarray`](https://corteva.github.io/rioxarray/html/index.html) more heavily
 
 ## General housekeeping things we could tackle:
  - Fix regression testing using pytest, add more regression tests
