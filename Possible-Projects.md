@@ -18,6 +18,8 @@
 
 - Discussion of coupling features in ForestClaw.   Possible avenue to coupling GeoClaw with other applications? (Donna)
 
+- Serre-Green-Nagdi (SGN) solver (Donna)
+
 
 ## General housekeeping things we could tackle:
  - Fix regression testing using pytest, add more regression tests
