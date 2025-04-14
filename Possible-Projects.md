@@ -14,6 +14,11 @@
     - More complete example of realistic tsunami from source to inundation
  - Adopt [`xarray`](https://docs.xarray.dev/en/stable/index.html) and [`rioxarray`](https://corteva.github.io/rioxarray/html/index.html) more heavily
 
+- Shallow water on the cubed sphere with source terms - problems with ghost cell interpolation at cubed sphere patch boundaries (Donna)
+
+- Discussion of coupling features in ForestClaw.   Possible avenue to coupling GeoClaw with other applications? (Donna)
+
+
 ## General housekeeping things we could tackle:
  - Fix regression testing using pytest, add more regression tests
  - Are flagregions checked based on cell centers or edges?  (Causes problems in regression testing)
