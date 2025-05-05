@@ -1,13 +1,13 @@
 ### Feel free to add things below...
 
-**Even better:**  Briefly summarize here, and then link to an issue in some Clawpack repository, creating a new one if necessary (e.g. in [geoclaw/issues](https://github.com/clawpack/geoclaw/issues) or another repository such as visclaw if that's more relevant).  Having it as an issue makes it easier for other to join the discussion about it, and makes sure it doesn't get lost after the worshop ends.
+**Or even better:**  Briefly summarize here, and then link to an issue in some Clawpack repository, creating a new one if necessary (e.g. in [geoclaw/issues](https://github.com/clawpack/geoclaw/issues) or another repository such as visclaw if that's more relevant).  Having it as an issue makes it easier for other to join the discussion about it, and makes sure it doesn't get lost after the worshop ends.
 
 
 ## Possible topics for the hackathon:
 
  - Add sediment transport to D-Claw (and GeoClaw?)
  - Add precipitation as a standard feature in GeoClaw and D-Claw
- - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311)
+ - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311) and some more recent [examples with structures and debris tracking](https://depts.washington.edu/ptha/CopesHubTsunamis/vis3d/index.html).
  - Add more examples to geoclaw/examples, e.g. 
     - Periodic in longitude on sphere
     - Illustrating restart capabilities
@@ -19,6 +19,10 @@
 - Discussion of coupling features in ForestClaw.   Possible avenue to coupling GeoClaw with other applications? (Donna)
 
 - Serre-Green-Nagdi (SGN) solver (Donna)
+
+- Creating a new Docker image(s) for Clawpack/GeoClaw, in particular one with PETSc installed (work on Friday with Jed).
+
+- The GeoClaw [BMI](https://csdms.colorado.edu/wiki/BMI) developed [here](https://github.com/henrichsen/GeoClaw_BMI) for the [National Water Model](https://water.noaa.gov/about/nwm), and possible applications for connecting GeoClaw to other models.
 
 
 ## General housekeeping things we could tackle:
