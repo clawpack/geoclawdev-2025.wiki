@@ -22,6 +22,8 @@
 
 - Serre-Green-Nagdi (SGN) solver (Donna)
 
+- Discuss eventual SGN+D-Claw code
+
 - Creating a new Docker image(s) for Clawpack/GeoClaw, in particular one with PETSc installed (work on Friday with Jed).
 
 - The GeoClaw [BMI](https://csdms.colorado.edu/wiki/BMI) developed [here](https://github.com/henrichsen/GeoClaw_BMI) for the [National Water Model](https://water.noaa.gov/about/nwm), and possible applications for connecting GeoClaw to other models. 
