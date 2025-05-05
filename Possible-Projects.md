@@ -6,7 +6,9 @@
 ## Possible topics for the hackathon:
 
  - Add sediment transport to D-Claw (and GeoClaw?)
- - Add precipitation as a standard feature in GeoClaw and D-Claw
+ - Add precipitation as a standard feature in GeoClaw and D-Claw (Katy)
+    - Create a general 'dq' feature, similar to dtopo that allows within-simulation changes to q. This could be used for adding precipitation, among other things.
+    - Update the standard D-Claw variables to include a storage layer for water thinner than drytol (see photo of notes on Katy's whiteboard).
  - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311) and some more recent [examples with structures and debris tracking](https://depts.washington.edu/ptha/CopesHubTsunamis/vis3d/index.html).
  - Add more examples to geoclaw/examples, e.g. 
     - Periodic in longitude on sphere
