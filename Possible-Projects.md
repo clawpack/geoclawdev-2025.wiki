@@ -24,7 +24,7 @@
 
 - Discuss eventual SGN+D-Claw code
 
-- Create brief addition to documentation that describes the typical filestructure of an application directory.
+- Create brief addition to documentation that describes the typical file structure of an application directory (Katy).
 
 - Creating a new Docker image(s) for Clawpack/GeoClaw, in particular one with PETSc installed (work on Friday with Jed).
 
