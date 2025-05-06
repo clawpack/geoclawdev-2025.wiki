@@ -10,6 +10,10 @@
  - Add precipitation as a standard feature in GeoClaw and D-Claw (Katy)
     - Create a general 'dq' feature, similar to dtopo that allows within-simulation changes to q. This could be used for adding precipitation, among other things.
     - Update the standard D-Claw variables to include a storage layer for water thinner than drytol (see photo of notes on Katy's whiteboard).
+ - Consider putting somethings Dave has developed into geoclaw python libraries (or [digger](https://code.usgs.gov/ghsc/lhp/digger), or elsewhere) (Katy, Dave)
+    - regions to GIS files
+    - FGMax to geotif or netcdf
+
  - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311) and some more recent [examples with structures and debris tracking](https://depts.washington.edu/ptha/CopesHubTsunamis/vis3d/index.html).
  - Add more examples to geoclaw/examples, e.g. 
     - Periodic in longitude on sphere
