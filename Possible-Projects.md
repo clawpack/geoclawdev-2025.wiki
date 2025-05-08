@@ -6,6 +6,7 @@
 ## Possible topics for the hackathon:
 
  - Add sediment transport to D-Claw (and GeoClaw?)
+ - Question about conservation of mass for a synthetic depositional problem (Katy will explain)
  - More general approach for defining arrival time in Geoclaw (e.g., based on velocity rather than altitude, or similar). Dave has a branch already. There are some tricky details for lahars into lakes.
  - Add precipitation as a standard feature in GeoClaw and D-Claw (Katy)
     - Create a general 'dq' feature, similar to dtopo that allows within-simulation changes to q. This could be used for adding precipitation, among other things.
