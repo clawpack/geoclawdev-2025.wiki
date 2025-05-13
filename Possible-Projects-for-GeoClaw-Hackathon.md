@@ -1,4 +1,7 @@
+
 ### Feel free to add things below...
+
+for the [GeoClaw Hackathon 2025](https://www.clawpack.org/geoclawdev‐2025)
 
 **Or even better:**  Briefly summarize here, and then link to an issue in some Clawpack repository, creating a new one if necessary (e.g. in [geoclaw/issues](https://github.com/clawpack/geoclaw/issues) or another repository such as visclaw if that's more relevant).  Having it as an issue makes it easier for other to join the discussion about it, and makes sure it doesn't get lost after the worshop ends.
 
