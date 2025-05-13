@@ -32,7 +32,7 @@
 
 - Create brief addition to documentation that describes the typical file structure of an application directory (Katy).
 
-- Creating a new Docker image(s) for Clawpack/GeoClaw, in particular one with PETSc installed (work on Friday with Jed).
+- Creating a new Docker image(s) for Clawpack/GeoClaw, in particular one with PETSc installed (work on Friday with Jed). See https://github.com/clawpack/docker-files/pull/15.
 
 - The GeoClaw [BMI](https://csdms.colorado.edu/wiki/BMI) developed [here](https://github.com/henrichsen/GeoClaw_BMI) for the [National Water Model](https://water.noaa.gov/about/nwm), and possible applications for connecting GeoClaw to other models. 
 
