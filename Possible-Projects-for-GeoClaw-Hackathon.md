@@ -22,8 +22,8 @@
     - Periodic in longitude on sphere
     - Illustrating restart capabilities
     - More complete example of realistic tsunami from source to inundation
-    - Tsunami run-ups with dispersive effects using [BoussClaw](https://www.clawpack.org/bouss2d.html) on a simple sloping beach and validate the results (Takuya)
-    - Storm surges or meteotsunamis under conditions of pre-computed atmospheric fields using the [OWI_integration](https://github.com/mandli/geoclaw/tree/OWI_integration) branch (Takuya)
+    - Tsunami run-ups with dispersive effects using [BoussClaw](https://www.clawpack.org/bouss2d.html) on a simple sloping beach (Takuya)
+    - Storm surges or meteotsunamis under pre-computed atmospheric conditions using the [`OWI_integration`](https://github.com/mandli/geoclaw/tree/OWI_integration) branch (Takuya)
 
  - Adopt [`xarray`](https://docs.xarray.dev/en/stable/index.html) and [`rioxarray`](https://corteva.github.io/rioxarray/html/index.html) more heavily, and/or adopt [`pooch`](https://www.fatiando.org/pooch/latest/index.html) for fetching remote data files.
 
