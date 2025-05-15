@@ -17,10 +17,14 @@
     - FGMax to geotif or netcdf
 
  - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311) and some more recent [examples with structures and debris tracking](https://depts.washington.edu/ptha/CopesHubTsunamis/vis3d/index.html).
+ - 2D and 3D visualizations using Julia [VisClaw.jl](https://github.com/hydrocoast/VisClaw.jl) (Takuya)
  - Add more examples to geoclaw/examples, e.g. 
     - Periodic in longitude on sphere
     - Illustrating restart capabilities
     - More complete example of realistic tsunami from source to inundation
+    - Tsunami run-ups with dispersive effects using [BoussClaw](https://www.clawpack.org/bouss2d.html) on a simple sloping beach and validate the results (Takuya)
+    - Storm surges or meteotsunamis under conditions of pre-computed atmospheric fields using the [OWI_integration](https://github.com/mandli/geoclaw/tree/OWI_integration) branch (Takuya)
+
  - Adopt [`xarray`](https://docs.xarray.dev/en/stable/index.html) and [`rioxarray`](https://corteva.github.io/rioxarray/html/index.html) more heavily, and/or adopt [`pooch`](https://www.fatiando.org/pooch/latest/index.html) for fetching remote data files.
 
 - Shallow water on the cubed sphere with source terms - problems with ghost cell interpolation at cubed sphere patch boundaries (Donna)
