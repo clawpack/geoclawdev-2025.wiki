@@ -1,4 +1,1 @@
-- 2D and 3D visualizations using Julia [VisClaw.jl](https://github.com/hydrocoast/VisClaw.jl) (Takuya)
-- Update the [OWI_integration](https://github.com/mandli/geoclaw/tree/OWI_integration) branch (Takuya)
-- Test the global simulation [surge-examples](https://github.com/mandli/surge-examples/tree/main/global) and add a new example (Takuya)
-- Perform tsunami run-up tests with dispersive effects using [BoussClaw](https://www.clawpack.org/bouss2d.html) on a simple sloping beach and validate the results (Takuya) 
+ 
