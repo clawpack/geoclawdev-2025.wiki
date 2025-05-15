@@ -22,7 +22,8 @@
     - Periodic in longitude on sphere
     - Illustrating restart capabilities
     - More complete example of realistic tsunami from source to inundation
-    - Tsunami run-ups with dispersive effects using [BoussClaw](https://www.clawpack.org/bouss2d.html) on a simple sloping beach (Takuya)
+    - A volcanic tsunami event, such as in [Sandanbata et al. (2024)](https://doi.org/10.1029/2023GL106949), using [BoussClaw](https://www.clawpack.org/bouss2d.html) (Takuya)
+    - Tsunami run-up tests with dispersive effects on a simple sloping beach (e.g., [Benchmark Methods for Tsunami Model Validation and Verification](https://nctr.pmel.noaa.gov/benchmark/)) (Takuya)
     - Storm surges or meteotsunamis under pre-computed atmospheric conditions using the [`OWI_integration`](https://github.com/mandli/geoclaw/tree/OWI_integration) branch (Takuya)
 
  - Adopt [`xarray`](https://docs.xarray.dev/en/stable/index.html) and [`rioxarray`](https://corteva.github.io/rioxarray/html/index.html) more heavily, and/or adopt [`pooch`](https://www.fatiando.org/pooch/latest/index.html) for fetching remote data files.
