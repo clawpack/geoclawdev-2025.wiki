@@ -56,6 +56,7 @@
  - Test if GeoClaw works with more than 2 ghost cells?
  - Think about ways to make `num_eqn` aka `nvar` aka `meqn` a constant value instead of variable using iso-c bindings. Test if this speeds up the code.
  - Speed up limiters using a "merge" command.
+ - Add priority ordering option when specifying topofiles to make sure the right one is used where overlapping.
 
 ## Requests from users or developers who can't attend...
 
