@@ -47,6 +47,7 @@
 
 ## General housekeeping things we could tackle:
  - Fix regression testing using pytest, add more regression tests
+ - Are gauges properly working (output at initial and final times? info for surges?)
  - Are flagregions checked based on cell centers or edges?  (Causes problems in regression testing)
  - Test if GeoClaw works with more than 2 ghost cells?
  - Think about ways to make `num_eqn` aka `nvar` aka `meqn` a constant value instead of variable using iso-c bindings. Test if this speeds up the code.
