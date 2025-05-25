@@ -17,9 +17,11 @@
     - FGMax to geotif or netcdf
 
  - PyVista/GeoVista visualization tools in 3D, see [visclaw/issues/311](https://github.com/clawpack/visclaw/issues/311) and some more recent [examples with structures and debris tracking](https://depts.washington.edu/ptha/CopesHubTsunamis/vis3d/index.html).
+   https://www.scipy2025.scipy.org/
+
  - 2D and 3D visualizations using Julia [VisClaw.jl](https://github.com/hydrocoast/VisClaw.jl) (Takuya)
  - Add more examples to geoclaw/examples, e.g. 
-    - Periodic in longitude on sphere
+    - Periodic in longitude on sphere, with GeoVista plotting as in [this example](https://depts.washington.edu/clawpack/dev_pyvista/Sphere_chile2010_frame2.jpg)
     - Illustrating restart capabilities
     - More complete example of realistic tsunami from source to inundation
     - A volcanic tsunami event, such as in [Sandanbata et al. (2024)](https://doi.org/10.1029/2023GL106949), using [BoussClaw](https://www.clawpack.org/bouss2d.html) (Takuya)
@@ -47,6 +49,8 @@
 - The GeoClaw [BMI](https://csdms.colorado.edu/wiki/BMI) developed [here](https://github.com/henrichsen/GeoClaw_BMI) for the [National Water Model](https://water.noaa.gov/about/nwm), and possible applications for connecting GeoClaw to other models. 
 
   See also this paper: E. Hamidi et al., Coupling Coastal and Hydrologic Models through Next Generation National Water Model Framework. J. Hydrol. Eng. 30, (2024).  [https://doi.org/10.1061/JHYEFF.HEENG-6343](https://ascelibrary.org/doi/10.1061/JHYEFF.HEENG-6343)
+
+- Discuss switching to [MyST](https://mystmd.org/) for examples and/or documentation.
 
 
 ## General housekeeping things we could tackle:
